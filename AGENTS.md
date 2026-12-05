@@ -6,7 +6,7 @@ Branch Off Holdings
 
 ## Repo Purpose
 
-`hello-ai` is a Cloudflare Workers AI demo and contract-hardening project. Keep this repo focused on Cloudflare Worker runtime behavior, Workers AI calls, route contracts, and safe validation.
+`hello-ai` is the BranchOps AI intake Worker and contract-hardening project. Keep this repo focused on Cloudflare Worker runtime behavior, Workers AI calls, route contracts, and safe validation.
 
 ## Cloudflare Docs Requirement
 
@@ -24,7 +24,7 @@ For all limits and quotas, retrieve from the product's `/platform/limits/` page.
 | Command | Purpose |
 |---------|---------|
 | `npx wrangler dev` | Local development |
-| `npx wrangler deploy` | Deploy to Cloudflare |
+| `npx wrangler deploy` | Deploy to Cloudflare only after explicit approval |
 | `npx wrangler types` | Generate TypeScript types |
 
 Run `wrangler types` after changing bindings in `wrangler.jsonc`.
@@ -84,7 +84,7 @@ Relevant source categories for this repo:
 6. Make the smallest safe change.
 7. Validate with available Wrangler or TypeScript commands before completion.
 
-## Required Codex Output
+## Evidence format
 
 ```text
 Files inspected:
@@ -96,30 +96,8 @@ Recommended next step:
 BranchOps asset note:
 ```
 
-## BranchOps Agency Review Protocol
+## Repository-specific execution and evidence
 
-Primary agency: AI Platform / Cloudflare Worker Agency.
+Keep the specialized BranchOps intake Worker and its public API contracts separate from the internal control plane. Validate with `npm run validate` and, where available, `npm run deploy:dry-run`. The deploy command requires separate approval; protect admin routes, secrets, D1 data and tenant boundaries.
 
-Every Codex task in this repo must route work through real departments, name the roles involved, perform review, and produce a handoff before the job is considered complete.
-
-Every final Codex response must include:
-1. Objective
-2. Classification
-3. Primary Agency
-4. Departments / Roles Involved table
-5. Work Completed
-6. Files Changed
-7. Validation Performed
-8. Risks / Compliance Notes
-9. Source-of-Truth Updates Needed
-10. Executive Review Board Decision: APPROVE / REVISE / BLOCK / ESCALATE
-11. Handoff
-12. Next Executable Codex Prompt
-
-No task is complete unless the Executive Review Board decision is included.
-
-Every task must state whether Airtable, Notion, GitHub, Cloudflare, Stripe, Mailchimp, or another system needs an update.
-
-Always name the specific departments and roles involved. Do not say only: the agency handled it.
-
-See docs/BRANCHOPS_REPO_OPERATING_PACK.md for the full department roster, templates, handoff rules, and prompt library.
+Inspect existing work, issues, PRs and repository instructions before changes. Use relevant expertise and authorized tools directly. Preserve applicable independent review, owner approvals and permission boundaries; hand off only for a material transfer. Use focused review branches, not direct default-branch edits. Do not auto-merge, deploy or make consequential changes without approval. Report actual files, commit/PR, validation performed, results, risks, blockers and release state. Never invent review, tests or completion; if local execution is unavailable, disclose that and use available CI.
